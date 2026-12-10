@@ -3,7 +3,7 @@
  "package": "circus",
  "version": "1.0.0",
  "title": "مكتبة circus للغة APL",
- "description": "مكتبة circus للغة APL. كلمات عربية للغة APL تلف حزمة circus.",
+ "description": "إدارة عمليات ومقابس متعددة بأسماء عربية: مراقبتها ونشر إحصاءاتها.",
  "entry": "circus_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
